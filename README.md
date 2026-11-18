@@ -39,13 +39,13 @@ I'm a Full-Stack Developer specializing in the MERN stack and modern full stack 
 ### Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,nodejs,express,mongodb,git,vercel,postgresql" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,nodejs,express,nest.js,mongodb,git,vercel,postgresql" />
 </p>
 
 | Category | Technologies |
 |---|---|
 | **Frontend** | React, Next.js, TypeScript, JavaScript, Tailwind CSS |
-| **Backend** | Node.js, Express.js |
+| **Backend** | Node.js, Express.js | Nest.js |
 | **Database** | MongoDB, PostgreSql
 | **AI / GenAI** | OpenAI API |
 | **Tools** | Git, GitHub, Vercel |
