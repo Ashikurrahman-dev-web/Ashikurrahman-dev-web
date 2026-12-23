@@ -48,7 +48,7 @@ I'm a Full-Stack Developer specializing in the MERN stack and modern full stack 
 | **Backend** | Node.js, Express.js, Nest.js |
 | **Database** | MongoDB, PostgreSql
 | **AI / GenAI** | OpenAI API |
-| **Tools** | Git, GitHub, Vercel |
+| **Tools** | Git, GitHub, Vercel, Docker |
 
 ---
 
